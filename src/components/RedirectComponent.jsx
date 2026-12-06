@@ -6,7 +6,7 @@ function RedirectComponent() {
 
   useEffect(() => {
     if (countdown === 0) {
-      window.location.href = "https://www.PestorsPointers.com";
+      window.location.href = "https://www.pestorspointers.com/courses";
       return;
     }
 
@@ -35,7 +35,7 @@ function RedirectComponent() {
           <Typography variant="body1" sx={{ mb: 3 }}>
             If interested in learning more, please checkout{" "}
             <Link
-              href="https://www.PestorsPointers.com"
+              href="https://www.pestorspointers.com/courses"
               target="_blank"
               rel="noopener noreferrer"
               underline="hover"
